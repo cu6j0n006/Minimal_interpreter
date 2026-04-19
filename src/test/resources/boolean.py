@@ -1,0 +1,5 @@
+print(True)
+print(False)
+print(True + True)
+print(True + False)
+print(False + False)
